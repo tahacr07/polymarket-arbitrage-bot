@@ -3,13 +3,6 @@
 Polymarket Bot, Polymarket Trading Bot, Polymarket Arbitrage Bot, Polymarket Automatic Trading Bot
 Advanced Polymarket Trading Bot (Python) – A high-performance automated trading system for Polymarket prediction markets, built in Python. Supports gasless trading, real-time WebSocket market data streaming, and fully automated arbitrage and volatility strategies optimized for short-term and high-frequency trading environments. Designed for efficient capital allocation, low-latency execution, and scalable quantitative crypto trading.
 
-## Contact info
-
-Gmail: benjamin.bigdev@gmail.com
-
-Telegram: [@BenjaminCup](https://t.me/BenjaminCup)
-
-X : [@benjaminccup](https://x.com/benjaminccup)
 
 
 ## Key Capabilities
@@ -42,10 +35,8 @@ X : [@benjaminccup](https://x.com/benjaminccup)
 ### Installation
 
 ```bash
-git clone https://github.com/Benjamin-cup/Arbitrage-bot-Polymarket.git
-cd Arbitrage-bot-Polymarket
-pip install -r requirements.txt
-```
+git clone https://github.com/tahacr07/polymarket-arbitrage-bot.git
+cd polymarket-arbitrage-bot
 
 ### Configuration
 
